@@ -7,6 +7,12 @@
   <a href="mailto:mahidulmoon@gmail.com">Email</a>
 </p>
 
+<!-- <p align="center">
+  <a href="https://github.com/mahidulmoon">
+    <img src="https://komarev.com/ghpvc/?username=mahidulmoon&label=Profile%20Views&color=blue&style=flat-square" alt="profile views" />
+  </a>
+</p> -->
+
 ---
 
 ## 👨‍💻 About Me
